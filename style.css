@@ -1,0 +1,98 @@
+h1 {
+    color: blue;
+    text-align: center;
+    background-color: paleturquoise;
+    border-radius: 20px;
+    border: 3px solid crimson;
+}
+
+mark {
+    color: blue;
+    background-color: yellow;
+}
+
+i {
+    color: crimson;
+
+}
+
+h4 {
+    color: green;
+}
+
+.p {
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.gg {
+    text-align: center;
+}
+
+.bb {
+    background-color: black;
+    text-align: center;
+}
+
+.hh {
+    width: 100%;
+    height: 25px;
+}
+
+.kk {
+    width: 20%;
+    background-color: blue;
+}
+
+.tt {
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.ll {
+    background-color: green;
+    color: white;
+    width: 100px;
+}
+
+.ll,
+.ee {
+    border: 2px solid black;
+}
+
+.ee {
+    background-color: blue;
+    width: 500px;
+}
+
+td {
+    text-align: left;
+    color: white;
+    text-align: center;
+    border: 2px solid black;
+
+}
+
+.aa {
+    background-color: red;
+    width: 100px;
+}
+
+.qq {
+    background-color: black;
+}
+
+.zz {
+    background-color: red;
+    width: 100px;
+}
+
+.cc {
+    background-color: black;
+}
+
+table {
+    padding: 8px;
+}
